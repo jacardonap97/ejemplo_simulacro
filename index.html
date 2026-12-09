@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce Altura Cowork, espacios de trabajo flexibles en Medellín.">
+    <title>Altura Cowork | Espacios para trabajar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header" id="home">
+
+        <div class="header-container">
+
+            <a href="#home" class="site-logo">
+                Altura
+                <small>Cowork</small>
+            </a>
+
+            <!-- Menú para celulares -->
+            <input type="checkbox" id="menu-check" class="menu-check">
+
+            <label for="menu-check" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="visually-hidden">Abrir menú</span>
+            </label>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#spaces">Espacios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Opiniones</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <h1 class="hero-title">
+                    <span>Espacios que impulsan</span>
+                    tu forma de trabajar
+                </h1>
+
+                <p class="hero-description">
+                    Escritorios, oficinas y salas listas para que tu equipo se concentre,
+                    se reúna y crezca sin preocuparse por nada más.
+                </p>
+
+                <form class="reservation-form" action="#faq">
+
+                    <label for="reservation-email" class="visually-hidden">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="reservation-email"
+                        name="email"
+                        placeholder="tucorreo@ejemplo.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <button type="submit" class="btn btn-primary">
+                        Reservar visita
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section class="about-section section" id="about">
+
+            <div class="about-container container">
+
+                <div class="about-content">
+
+                    <span class="section-tag">Nosotros</span>
+
+                    <h2 class="section-title">
+                        Un lugar pensado para concentrarte y conectar
+                    </h2>
+
+                    <p class="section-description">
+                        Tenemos tres sedes en El Poblado, Laureles y Envigado con
+                        internet de fibra, café de origen y comunidad. Llegas con
+                        tu portátil y nosotros nos encargamos del resto.
+                    </p>
+
+                    <a href="#spaces" class="btn btn-primary">
+                        Ver espacios →
+                    </a>
+
+                </div>
+
+                <img
+                    src="assets/img/cowork.jpg"
+                    alt="Personas trabajando en un espacio de coworking"
+                    width="600"
+                    height="400"
+                    class="about-image"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- ESPACIOS -->
+        <section class="spaces-section section" id="spaces">
+
+            <div class="container">
+
+                <div class="spaces-content">
+                    <span class="section-tag">Espacios</span>
+
+                    <h2 class="section-title">
+                        Planes para cada etapa de tu equipo
+                    </h2>
+
+                    <p class="section-description">
+                        Freelancers, startups y equipos remotos ya trabajan
+                        con nosotros todos los días.
+                    </p>
+                </div>
+
+                <div class="spaces-grid">
+
+                    <article class="space-card">
+                        <span class="space-icon" aria-hidden="true">▣</span>
+
+                        <h3>Escritorio flexible</h3>
+
+                        <p>
+                            Elige cualquier puesto libre y trabaja el día que quieras.
+                        </p>
+                    </article>
+
+                    <article class="space-card">
+                        <span class="space-icon" aria-hidden="true">▤</span>
+
+                        <h3>Oficina privada</h3>
+
+                        <p>
+                            Un espacio cerrado para tu equipo, con llave y mobiliario incluido.
+                        </p>
+                    </article>
+
+                    <article class="space-card">
+                        <span class="space-icon" aria-hidden="true">▧</span>
+
+                        <h3>Salas de reunión</h3>
+
+                        <p>
+                            Resérvalas por horas, con pantalla y videollamada listas.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREGUNTAS Y BOLETÍN -->
+        <section class="faq-section section" id="faq">
+
+            <div class="faq-container container">
+
+                <div class="faq-content">
+
+                    <h2 class="section-title" id="faq-title">
+                        Preguntas frecuentes
+                    </h2>
+
+                    <div class="faq-list">
+
+                        <details class="faq-item">
+                            <summary>
+                                ¿Puedo visitar antes de pagar?
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Sí. Reserva una visita gratis y trabaja un día completo
+                                con nosotros.
+                            </p>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>
+                                ¿Qué incluye la membresía?
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Internet, café, impresión básica, lockers y acceso
+                                a eventos de la comunidad.
+                            </p>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>
+                                ¿Puedo cambiar de plan?
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Claro. Puedes subir o bajar de plan cada mes sin penalidad.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </div>
+
+
+                <div class="newsletter-content">
+
+                    <h2 class="newsletter-title">
+                        ¿Quieres conocer Altura?
+                    </h2>
+
+                    <p class="section-description">
+                        Suscríbete a nuestro boletín y recibe eventos, promociones
+                        y novedades de la comunidad.
+                    </p>
+
+                    <form class="newsletter-form" action="#faq">
+
+                        <label for="newsletter-email" class="visually-hidden">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="tucorreo@ejemplo.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <button type="submit" class="btn btn-primary">
+                            Suscribirme
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OPINIONES -->
+        <section class="testimonials-section section" id="testimonials">
+
+            <div class="container">
+
+                <div class="testimonials-heading">
+
+                    <span class="section-tag">Opiniones</span>
+
+                    <h2 class="section-title">
+                        Lo que dice nuestra comunidad
+                    </h2>
+
+                </div>
+
+
+                <div class="testimonials-track">
+
+                    <article class="testimonial-card" id="testimonial-1">
+
+                        <figure>
+
+                            <figcaption class="testimonial-author">
+                                <span class="avatar" aria-hidden="true">LM</span>
+
+                                <div>
+                                    <h3>Laura Mejía</h3>
+                                    <p>Diseñadora freelance</p>
+                                </div>
+                            </figcaption>
+
+                            <blockquote>
+                                Desde que trabajo en Altura soy el doble de productiva.
+                                Y el café es buenísimo.
+                            </blockquote>
+
+                        </figure>
+
+                    </article>
+
+
+                    <article class="testimonial-card" id="testimonial-2">
+
+                        <figure>
+
+                            <figcaption class="testimonial-author">
+                                <span class="avatar" aria-hidden="true">AC</span>
+
+                                <div>
+                                    <h3>Andrés Cardona</h3>
+                                    <p>CEO de una startup</p>
+                                </div>
+                            </figcaption>
+
+                            <blockquote>
+                                Pasamos de tres a doce personas sin cambiar de oficina.
+                                Crecieron con nosotros.
+                            </blockquote>
+
+                        </figure>
+
+                    </article>
+
+
+                    <article class="testimonial-card" id="testimonial-3">
+
+                        <figure>
+
+                            <figcaption class="testimonial-author">
+                                <span class="avatar" aria-hidden="true">SR</span>
+
+                                <div>
+                                    <h3>Sofía Rendón</h3>
+                                    <p>Desarrolladora remota</p>
+                                </div>
+                            </figcaption>
+
+                            <blockquote>
+                                Encontré una comunidad increíble. Ya no trabajo sola
+                                desde la casa.
+                            </blockquote>
+
+                        </figure>
+
+                    </article>
+
+                </div>
+
+
+                <div class="carousel-indicators" aria-label="Indicadores de opiniones">
+                    <a href="#testimonial-1" aria-label="Ver opinión de Laura"></a>
+                    <a href="#testimonial-2" aria-label="Ver opinión de Andrés"></a>
+                    <a href="#testimonial-3" aria-label="Ver opinión de Sofía"></a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRECIOS -->
+        <section class="pricing-section section" id="pricing">
+
+            <div class="container">
+
+                <div class="pricing-heading">
+
+                    <span class="section-tag">Precios</span>
+
+                    <h2 class="section-title">
+                        Elige el plan que se ajusta a ti
+                    </h2>
+
+                </div>
+
+
+                <div class="pricing-grid">
+
+                    <article class="pricing-card">
+
+                        <h3>Flexible</h3>
+
+                        <p class="price">
+                            $350.000 <small>COP / mes</small>
+                        </p>
+
+                        <ul class="pricing-features">
+                            <li>10 días al mes</li>
+                            <li>Internet y café incluidos</li>
+                            <li>Acceso a las 3 sedes</li>
+                        </ul>
+
+                        <a href="#faq" class="btn btn-outline">
+                            Quiero este plan
+                        </a>
+
+                    </article>
+
+
+                    <article class="pricing-card featured-plan">
+
+                        <span class="popular-tag">Más elegido</span>
+
+                        <h3>Equipo</h3>
+
+                        <p class="price">
+                            $1.200.000 <small>COP / mes</small>
+                        </p>
+
+                        <ul class="pricing-features">
+                            <li>Oficina privada para 4 personas</li>
+                            <li>10 horas de sala de reunión</li>
+                            <li>Dirección comercial</li>
+                        </ul>
+
+                        <a href="#faq" class="btn btn-dark">
+                            Quiero este plan
+                        </a>
+
+                    </article>
+
+
+                    <article class="pricing-card">
+
+                        <h3>Empresa</h3>
+
+                        <p class="price">
+                            $2.500.000 <small>COP / mes</small>
+                        </p>
+
+                        <ul class="pricing-features">
+                            <li>Piso privado para 10 personas</li>
+                            <li>Salas de reunión ilimitadas</li>
+                            <li>Soporte prioritario</li>
+                        </ul>
+
+                        <a href="#faq" class="btn btn-outline">
+                            Quiero este plan
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <div class="footer-container container">
+
+            <p class="copyright">
+                © 2026 Altura Cowork. Todos los derechos reservados.
+            </p>
+
+            <nav class="footer-nav" aria-label="Navegación del pie de página">
+                <a href="#about">Nosotros</a>
+                <a href="#spaces">Espacios</a>
+                <a href="#testimonials">Opiniones</a>
+                <a href="#home">Volver arriba ↑</a>
+            </nav>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

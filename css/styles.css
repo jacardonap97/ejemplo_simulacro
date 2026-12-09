@@ -1,0 +1,789 @@
+
+/* =====================================
+   1. VARIABLES Y ESTILOS GENERALES
+===================================== */
+
+:root {
+    --color-bg: #0F1720;
+    --color-surface: #1A2535;
+    --color-footer: #131D2A;
+    --color-accent: #FFB347;
+    --color-text: #FFFFFF;
+    --color-muted: #94A3B8;
+    --color-on-accent: #0F1720;
+    --color-error: #FF6B6B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section {
+    padding: 70px 0;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--color-accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: var(--color-muted);
+}
+
+
+/* =====================================
+   2. HEADER Y NAVEGACIÓN
+===================================== */
+
+.site-header {
+    background-color: var(--color-bg);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-container {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.site-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.site-logo small {
+    display: block;
+    color: var(--color-accent);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+/* Checkbox del menú móvil */
+
+.menu-check {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.menu-toggle {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-toggle span:not(.visually-hidden) {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-accent);
+    border-radius: 5px;
+}
+
+/* Enlaces del menú */
+
+.main-nav {
+    width: 100%;
+}
+
+.nav-list {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 15px 0;
+}
+
+.menu-check:checked ~ .main-nav .nav-list {
+    display: flex;
+}
+
+.nav-list a {
+    display: block;
+    color: var(--color-muted);
+    padding: 8px 0;
+    transition: color 0.3s;
+}
+
+.nav-list a:hover {
+    color: var(--color-accent);
+}
+
+
+/* =====================================
+   3. PORTADA PRINCIPAL
+===================================== */
+
+.hero-section {
+    min-height: 520px;
+    padding: 90px 5%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 50% 30%, rgba(255, 179, 71, 0.12), transparent 45%),
+        repeating-linear-gradient(
+            135deg,
+            transparent,
+            transparent 90px,
+            rgba(255, 255, 255, 0.015) 91px,
+            transparent 92px
+        ),
+        var(--color-bg);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+.hero-title {
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    display: block;
+    color: var(--color-accent);
+}
+
+.hero-description {
+    color: var(--color-muted);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+
+/* =====================================
+   4. FORMULARIOS Y BOTONES
+===================================== */
+
+.reservation-form,
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 480px;
+    margin: auto;
+}
+
+.reservation-form input,
+.newsletter-form input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 20px;
+    border: 1px solid #344253;
+    border-radius: 999px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: inherit;
+}
+
+.reservation-form input::placeholder,
+.newsletter-form input::placeholder {
+    color: var(--color-muted);
+}
+
+.reservation-form input:focus-visible,
+.newsletter-form input:focus-visible {
+    outline: 2px solid var(--color-accent);
+}
+
+.reservation-form input:user-invalid,
+.newsletter-form input:user-invalid {
+    border-color: var(--color-error);
+}
+
+.btn {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.btn-primary:hover {
+    background-color: #FFD08A;
+}
+
+.btn-outline {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.btn-dark {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.btn-dark:hover {
+    background-color: #263548;
+}
+
+
+/* =====================================
+   5. NOSOTROS
+===================================== */
+
+.about-section {
+    background-color: var(--color-bg);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-content .btn {
+    margin-top: 25px;
+}
+
+.about-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+/* =====================================
+   6. ESPACIOS
+===================================== */
+
+.spaces-section {
+    background-color: var(--color-bg);
+}
+
+.spaces-content {
+    margin-bottom: 35px;
+}
+
+.spaces-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.space-card {
+    padding: 25px;
+    background-color: var(--color-surface);
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.space-card:hover {
+    transform: translateY(-5px);
+}
+
+.space-icon {
+    display: inline-flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-size: 1.3rem;
+}
+
+.space-card h3 {
+    margin-bottom: 10px;
+}
+
+.space-card p {
+    color: var(--color-muted);
+}
+
+
+/* =====================================
+   7. PREGUNTAS FRECUENTES Y BOLETÍN
+===================================== */
+
+.faq-section {
+    background-color: var(--color-bg);
+}
+
+.faq-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    padding: 18px;
+    background-color: var(--color-surface);
+    border-radius: 12px;
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.faq-icon {
+    color: var(--color-accent);
+    font-size: 1.3rem;
+}
+
+.faq-item p {
+    color: var(--color-muted);
+    margin-top: 15px;
+}
+
+.newsletter-content {
+    align-self: start;
+}
+
+.newsletter-title {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.newsletter-form {
+    margin: 20px 0 0;
+}
+
+
+/* =====================================
+   8. OPINIONES
+===================================== */
+
+.testimonials-section {
+    background-color: var(--color-bg);
+}
+
+.testimonials-heading {
+    margin-bottom: 35px;
+}
+
+.testimonials-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 85%;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 5px 5px 20px;
+    scroll-snap-type: x mandatory;
+}
+
+.testimonial-card {
+    padding: 22px;
+    background-color: var(--color-surface);
+    border-radius: 20px;
+    scroll-snap-align: start;
+}
+
+.testimonial-card figure {
+    height: 100%;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.testimonial-author h3 {
+    font-size: 1rem;
+}
+
+.testimonial-author p {
+    color: var(--color-muted);
+    font-size: 0.85rem;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+}
+
+.testimonial-card blockquote {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.carousel-indicators a {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-muted);
+}
+
+.carousel-indicators a:hover,
+.carousel-indicators a:focus-visible {
+    background-color: var(--color-accent);
+}
+
+
+/* =====================================
+   9. PRECIOS
+===================================== */
+
+.pricing-section {
+    background-color: var(--color-bg);
+}
+
+.pricing-heading {
+    margin-bottom: 35px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.pricing-card {
+    position: relative;
+    padding: 25px;
+    background-color: var(--color-surface);
+    border-radius: 20px;
+}
+
+.pricing-card h3 {
+    margin-bottom: 15px;
+}
+
+.price {
+    color: var(--color-text);
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.price small {
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    font-weight: 400;
+}
+
+.pricing-features {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.pricing-features li {
+    color: var(--color-muted);
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.pricing-features li::before {
+    content: "✓ ";
+    color: var(--color-accent);
+}
+
+.pricing-card .btn {
+    width: 100%;
+}
+
+.featured-plan {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.featured-plan .price,
+.featured-plan .pricing-features li {
+    color: var(--color-on-accent);
+}
+
+.featured-plan .pricing-features li::before {
+    color: var(--color-on-accent);
+}
+
+.popular-tag {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-size: 0.75rem;
+}
+
+.featured-plan .btn-dark {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+
+/* =====================================
+   10. PIE DE PÁGINA
+===================================== */
+
+.site-footer {
+    padding: 30px 0;
+    background-color: var(--color-footer);
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.copyright {
+    color: var(--color-muted);
+    font-size: 0.8rem;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.footer-nav a {
+    color: var(--color-muted);
+    font-size: 0.8rem;
+}
+
+.footer-nav a:hover {
+    color: var(--color-accent);
+}
+
+
+/* =====================================
+   11. ACCESIBILIDAD Y ESTADOS
+===================================== */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+.menu-toggle:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+a:active,
+button:active {
+    transform: scale(0.98);
+}
+
+.menu-check:focus-visible + .menu-toggle {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   12. TABLET
+===================================== */
+
+@media (min-width: 768px) {
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        width: auto;
+    }
+
+    .nav-list,
+    .menu-check:checked ~ .main-nav .nav-list {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+        padding: 0;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-image {
+        height: 350px;
+    }
+
+    .spaces-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .testimonials-track {
+        grid-auto-columns: 48%;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+
+
+/* =====================================
+   13. ESCRITORIO
+===================================== */
+
+@media (min-width: 1024px) {
+
+    .nav-list {
+        gap: 25px;
+    }
+
+    .spaces-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .testimonials-track {
+        grid-auto-flow: initial;
+        grid-template-columns: repeat(3, 1fr);
+        overflow: visible;
+    }
+
+    .carousel-indicators {
+        display: none;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   14. MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none;
+    }
+
+}
